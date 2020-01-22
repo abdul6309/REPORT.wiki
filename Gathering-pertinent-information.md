@@ -37,12 +37,34 @@ This  mechanism  is used  to  land  the  Frisbee  over  the platform. It consist
 
 For knowing the launching mechanism refer to the following link:
 [https://www.researchgate.net/publication/317889479_Design_and_Manufacturing_of_Frisbee_Launching_Robot](https://www.researchgate.net/publication/317889479_Design_and_Manufacturing_of_Frisbee_Launching_Robot)
+[https://www.instructables.com/id/Disc-Throwing-Machine/](https://www.instructables.com/id/Disc-Throwing-Machine/)
 
 
 ## COMPONENTS AND SUB COMPONENTS
 1. Lipo Battery:
 
-![Lipo Battery](Lipo Battery)
+![https://images-na.ssl-images-amazon.com/images/I/51wJegf3Q8L._AC_.jpg](https://images-na.ssl-images-amazon.com/images/I/51wJegf3Q8L._AC_.jpg)
+ 
+2. Banana Plugs:
+
+3. Lipo Battery
+4. Banana Plugs
+
+5 Drone Motor and Electronic Speed Controller (ESC):
+![https://images-na.ssl-images-amazon.com/images/I/61bVCMDsqZL._AC_SL1500_.jpg](https://images-na.ssl-images-amazon.com/images/I/61bVCMDsqZL._AC_SL1500_.jpg)
+
+6. Lipo Battery Charger
+7. More ESCs
+8. Soldering Kit
+9. Electrical Tape
+10. Makecourse Coursekit
+
+## Components and figures:
+|-------|-------|
+
+
+
+
 
 
 ## References
