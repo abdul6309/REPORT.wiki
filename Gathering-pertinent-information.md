@@ -59,11 +59,6 @@ For knowing the launching mechanism refer to the following link:
 9. Electrical Tape
 10. Makecourse Coursekit
 
-## Components and figures:
-|-------|-------|
-
-
-
 
 
 
